@@ -1,0 +1,10 @@
+{
+  "mes": "Mayo 2026",
+  "inicio_semana": 4,
+  "total_dias": 31,
+  "personas": [
+    { "nombre": "Victor", "dias": [18,19,20,21,22], "color": "#CECBF6", "texto": "#3C3489" },
+    { "nombre": "Karla",  "dias": [6],              "color": "#9FE1CB", "texto": "#085041" },
+    { "nombre": "Aura",   "dias": [11,12,13,14,15], "color": "#F5C4B3", "texto": "#712B13" }
+  ]
+}
